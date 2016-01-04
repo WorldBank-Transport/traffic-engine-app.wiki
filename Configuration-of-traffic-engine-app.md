@@ -1,7 +1,7 @@
 # Open Traffic App
 What is the Open Traffic App?
 
-The Open Traffic App is the interfaces that lets users query data, plan routes, and view traffic data that has been collected as part of the Open Traffic project.
+The Open Traffic App is the interface that allows users to query data, plan routes, and view traffic data that has been collected as part of the Open Traffic project.
 
 **Setup requires configuring 4 main components.**
 
