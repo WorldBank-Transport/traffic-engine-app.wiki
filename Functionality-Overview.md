@@ -44,6 +44,26 @@ The route chosen represents the fastest route between the selected points for a 
 
 ## Saving and Sharing Routes
 
+### Saving a Route
+
+Once a route has been created, it is useful to be able to save this route for later study.  
+
+To save a route:
+
+1) Click 'Save Route'
+
+2) In the resulting pop-up, give the route a name.
+
+To view saved routes:
+
+1) Click the User menu in the top-right of page.
+
+2) Select 'Saved Routes'
+
+3) Click any route in the list to reload it.
+
+_Delete a Route_ To delete a route, click the red trash symbol
+
 # Viewing Network Statistics
 
 To view traffic statistics for an entire neighborhood, district, city, or region, use the Network tab.
