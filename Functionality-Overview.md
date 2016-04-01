@@ -2,6 +2,10 @@
 
 # Login and Select your Country
 
+The landing page for Open Traffic will prompt for a Username, Password, and City.
+
+Select the specific city that you are studying will preload the map and traffic data for that city.  
+
 # Planning a Route
 
 After logging in, you are brought to the Routing tab.  
