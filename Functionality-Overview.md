@@ -45,4 +45,6 @@ To add additional languages or update existing translations, make edits to the l
 
 New languages need to be added to the index.json
 
+# Branding
+
 # API Calls
