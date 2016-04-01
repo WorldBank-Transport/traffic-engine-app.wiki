@@ -40,6 +40,8 @@ After selecting the day and hour, you will be returned to the map and the route 
 
 The route chosen represents the fastest route between the selected points for a specific day and hour, however, you are still able to view traffic data for the segments along the route for all days and times.
 
+## Saving and Sharing Routes
+
 # Viewing Network Statistics
 
 To view traffic statistics for an entire neighborhood, district, city, or region, use the Network tab.
