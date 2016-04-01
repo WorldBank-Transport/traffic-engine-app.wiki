@@ -12,6 +12,12 @@
 
 For both the Routing and Network tabs, the data displayed can be filtered by day of week and hour of day.
 
+1) To enable filter, select "Enable Chart Filters"
+2) Click on hold your cursor on either the 'Speed by day of week' or 'Speed by hour of day' charts.
+3) Drag your cursor to display the chart filters and select the days and hours you wish to study.
+
+
+
 # Data Export
 Data can be exported from either the Routing tab or the Network tab.
 
