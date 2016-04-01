@@ -1,5 +1,17 @@
 # User Management
 
+# Planning a Route
+
+## Planning a Route by Time of Day
+
+# Viewing Network Statistics
+
+# Comparision
+
+# Filtering Days and Weeks
+
+For both the Routing and Network tabs, the data displayed can be filtered by day of week and hour of day.
+
 # Data Export
 Data can be exported from either the Routing tab or the Network tab.
 
