@@ -42,6 +42,14 @@ The route chosen represents the fastest route between the selected points for a 
 
 # Viewing Network Statistics
 
+To view traffic statistics for an entire neighborhood, district, city, or region, use the Network tab.
+
+On the network tab, traffic speeds are shown for all streets in the view window. 
+
+For large map areas, only major streets will be shown.  For more detail on traffic statistics for smaller streets, zoom into a specific area.
+
+_Instructions for comparing times and filtering by hour, day, and week are shown below._
+
 # Comparision
 
 # Filtering Days and Weeks
