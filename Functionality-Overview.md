@@ -1,6 +1,23 @@
 # User Management
 
+# Login and Select your Country
+
 # Planning a Route
+
+After logging in, you are brought to the Routing tab.  
+
+To plot a route, 
+
+1) Click once on the map to select an origin.
+2) Click a second time on the map to select a destination.
+
+OpenTripPlanner is used determine the fastest route between these two points.  
+
+3) Optional:  Each additional click on the map will add an additional point to the end of the route.
+
+_Remove a point_ To remove a point, click it again. To remove the most recent point, click the undo arrow in the top-right of the map.
+
+After each point is placed the route is updated with the average speed for each segment and the traffic data for the additional segments are added to the bar chart.
 
 ## Planning a Route by Time of Day
 
