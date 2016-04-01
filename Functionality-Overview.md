@@ -1,0 +1,30 @@
+# User Management
+
+# Data Export
+Data can be exported from either the Routing tab or the Network tab.
+
+## From the Routing tab:
+1) Create a route.
+2) Click the 'Export Data' button.
+3) A pop-up will prompt you to save a zip file.  Name and and save the zip file.
+
+The saved zip file will contain a shape file and a comma-separated data file.  This shape file and data file contain traffic data for the the segment routed in step 1. Filters applied to the day or hour are taken into account. The first column of the data file contain a list of segment ids.  Each of these ids corresponds to a segment in the shape file.
+
+## From the Network Tab
+
+1) Click the 'Export Data' button.
+2) A pop-up will prompt you to save a zip file.  Name and and save the zip file.
+
+The saved zip file will contain a shape file and a comma-separated data file.  This shape file and data file contain traffic data for all road segments visible in the view window. Filters applied to the day or hour are taken into account. The first column of the data file contain a list of segment ids.  Each of these ids corresponds to a segment in the shape file.
+
+_Comparison Mode:_ When in comparison mode the data file will include comparison statistics in addition to the individual traffic statistics for each time period being compared.
+
+# Internationalization
+
+The content displayed in the right column can be displayed in a variety of languages.  Use the date picker in the bottom right to select your language. 
+
+To add additional languages or update existing translations, make edits to the locale files found [here](https://github.com/WorldBank-Transport/traffic-engine-app/tree/master/src/main/resources/public/locales).
+
+New languages need to be added to the index.json
+
+# API Calls
