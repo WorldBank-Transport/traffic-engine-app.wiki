@@ -64,6 +64,18 @@ To view saved routes:
 
 _Delete a Route_ To delete a route, click the red trash symbol
 
+### Sharing a Route
+
+Once a route has been created, it may be useful to share the route for others to study.  Each route is represented by a URL.  Anyone with the URL for a route can view it.
+
+To find the URL for a route.
+
+1) Click 'Share Route'
+
+2) Copy the URL for your route from the pop-up.
+
+3) Email/text this url to anyone with a valid Open Traffic login.
+
 # Viewing Network Statistics
 
 To view traffic statistics for an entire neighborhood, district, city, or region, use the Network tab.
