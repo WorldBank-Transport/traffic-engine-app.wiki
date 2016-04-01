@@ -83,4 +83,6 @@ New languages need to be added to the index.json
 
 # Branding
 
+The logos for Grab, World Bank Group, and Korea Green Growth Partnership are stored in the source code [here](https://github.com/WorldBank-Transport/traffic-engine-app/tree/master/src/main/resources/public/images).
+
 # API Calls
