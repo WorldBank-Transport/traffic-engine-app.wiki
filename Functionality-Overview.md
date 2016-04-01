@@ -15,11 +15,26 @@ OpenTripPlanner is used determine the fastest route between these two points.
 
 3) Optional:  Each additional click on the map will add an additional point to the end of the route.
 
-_Remove a point_ To remove a point, click it again. To remove the most recent point, click the undo arrow in the top-right of the map.
-
 After each point is placed the route is updated with the average speed for each segment and the traffic data for the additional segments are added to the bar chart.
 
+_Removing a point_ To remove a point, click it again. To remove the most recent point, click the undo arrow in the top-right of the map.
+
+_Reseting a route_ Click 'Reset Route' to erase all points and start planning a new route.
+
 ## Planning a Route by Time of Day
+
+By default, the route selected by OpenTripPlanner between two points uses traffic data from all available weeks along that segment. 
+
+However, it it may be useful to view routes for a specific day and hour.
+
+To do this, 
+
+1) Select 'Show Fastest Route by Day and Hour'
+2) On the Day and Hour picker, choose the day of the week and the specific hour that you wish to study.
+
+After selecting the day and hour, you will be returned to the map and the route will be updated so that the route taken will use traffic data from the specific day and hour chosen.
+
+The route chosen represents the fastest route between the selected points for a specific day and hour, however, you are still able to view traffic data for the segments along the route for all days and times.
 
 # Viewing Network Statistics
 
