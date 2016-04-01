@@ -13,6 +13,7 @@ After logging in, you are brought to the Routing tab.
 To plot a route, 
 
 1) Click once on the map to select an origin.
+
 2) Click a second time on the map to select a destination.
 
 OpenTripPlanner is used determine the fastest route between these two points.  
@@ -31,9 +32,10 @@ By default, the route selected by OpenTripPlanner between two points uses traffi
 
 However, it it may be useful to view routes for a specific day and hour.
 
-To do this, 
+To do this:
 
 1) Select 'Show Fastest Route by Day and Hour'
+
 2) On the Day and Hour picker, choose the day of the week and the specific hour that you wish to study.
 
 After selecting the day and hour, you will be returned to the map and the route will be updated so that the route taken will use traffic data from the specific day and hour chosen.
@@ -59,7 +61,9 @@ _Instructions for comparing times and filtering by hour, day, and week are shown
 For both the Routing and Network tabs, the data displayed can be filtered by day of week and hour of day.
 
 1) To enable filter, select "Enable Chart Filters"
+
 2) Click on hold your cursor on either the 'Speed by day of week' or 'Speed by hour of day' charts.
+
 3) Drag your cursor to display the chart filters and select the days and hours you wish to study.
 
 
@@ -69,7 +73,9 @@ Data can be exported from either the Routing tab or the Network tab.
 
 ## From the Routing tab:
 1) Create a route.
+
 2) Click the 'Export Data' button.
+
 3) A pop-up will prompt you to save a zip file.  Name and and save the zip file.
 
 The saved zip file will contain a shape file and a comma-separated data file.  This shape file and data file contain traffic data for the the segment routed in step 1. Filters applied to the day or hour are taken into account. The first column of the data file contain a list of segment ids.  Each of these ids corresponds to a segment in the shape file.
@@ -77,6 +83,7 @@ The saved zip file will contain a shape file and a comma-separated data file.  T
 ## From the Network Tab
 
 1) Click the 'Export Data' button.
+
 2) A pop-up will prompt you to save a zip file.  Name and and save the zip file.
 
 The saved zip file will contain a shape file and a comma-separated data file.  This shape file and data file contain traffic data for all road segments visible in the view window. Filters applied to the day or hour are taken into account. The first column of the data file contain a list of segment ids.  Each of these ids corresponds to a segment in the shape file.
