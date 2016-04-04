@@ -116,6 +116,8 @@ Now instead of showing traffic statistics, the graphs will show the change is sp
 
 _Confidence Interval_ The confidence interval tool is used to adjust the t-test.  Statics for individuals segments are only compared if the data between the baseline and comparison weeks for that week pass a 2-sample t-test.  Increasing the confidence interval increases the rigor of the test.
 
+_Normalize Time versus Normalize Vehicles_ Normalizing by vehicle will give more weight to a segment/hour that has more vehicles.  Normalizing by time will weight each hour the same regardless of vehicle count. 
+
 # Filtering Days and Weeks
 
 For both the Routing and Network tabs, the data displayed can be filtered by day of week and hour of day.
