@@ -100,6 +100,22 @@ _Instructions for comparing times and filtering by hour, day, and week are shown
 
 # Comparision
 
+In addition to viewing statistics for individual weeks, traffic statistics can be compared between multiple weeks.
+
+To compare weeks.
+
+1.  Create a new route on the Routing tab OR open the Network tab.
+
+2.  Click the 'Compare' checkbox.
+
+3.  Select the week or weeks to serve as the baseline.
+
+4.  Select the week or weeks to serve as the comparison.  
+
+Now instead of showing traffic statistics, the graphs will show the change is speed for each day of the week or each hour of the day.  For instance, if Monday has an average speed of 6kph for the baseline and an average speed of 7kph for the comparison week, Monday will show a 16.7% increase between the baseline and comparison weeks.
+
+_Confidence Interval_ The confidence interval tool is used to adjust the t-test.  Statics for individuals segments are only compared if the data between the baseline and comparison weeks for that week pass a 2-sample t-test.  Increasing the confidence interval increases the rigor of the test.
+
 # Filtering Days and Weeks
 
 For both the Routing and Network tabs, the data displayed can be filtered by day of week and hour of day.
