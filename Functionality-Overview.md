@@ -1,5 +1,17 @@
 # User Management
 
+Three levels of users exist.
+
+_User_ Users can view data within the Open Traffic UI, save and share routes, and export non-sensitive data via CSV.
+
+_Admin_ Admins have all the rights of Users, however Admins can also view sensitive data via the CSV export.  Specifically, Admins have the ability to view vehicle count data.
+
+_Super Admin_ Super admins have all the rights of Admins, however, Super Admins can also add/edit/delete users.
+
+To edit or delete users, login as a super admin and go to "View Users" from the Welcome menu.
+
+To create new users, login as a supser admin and got o "Create Users" from the Welcome menu. 
+
 # Login and Select your Country
 
 The landing page for Open Traffic will prompt for a Username, Password, and City.
