@@ -216,3 +216,10 @@ GET: http://BASE_URL/weeklyStats
 | y2 | float | maximum latitude bounding box |
 | w1 | string | Comma separated string array of week ids |
 | w2 | string | Comma separated string array of week ids.  w2 is only used for comparison calls |
+
+Response:
+
+| Name | Type | Description |
+| --- | --- | --- |
+| weeklyStats | 168 length Array.  1 entry for each hour in the week | Each entry includes: index, speed, stdDeviation. | 
+
