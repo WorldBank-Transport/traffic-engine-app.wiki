@@ -180,8 +180,8 @@ Payload:
 | normalizeByTime | boolean | Normalize by time if true.  Vehicle cont if false |
 | compare | boolean | Is this a comparison request? |
 | routePoints | array | Array of route points in the format [{lat1, lng1},{lat2, lng2}, ... , {latN, LngN}] |
-| w1 | string | String array of week ids |
-
+| w1 | string | Comma separated string array of week ids |
+| w2 | string | Comma separated string array of week ids.  w2 is only used for comparison calls |
 Response:
 
 | Name | Type | Description |
