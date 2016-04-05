@@ -171,10 +171,13 @@ The logos for Grab, World Bank Group, and Korea Green Growth Partnership are sto
 POST: http://<base url>/route
 
 Payload:
-`{ "hour":null,
-   "day":null,
-   "confidenceInterval":"1",
-   "normalizeByTime":"true",
-   "compare":false,
-   "routePoints":[{"lat":13.75856049083096,"lng":100.51271438598633{"lat":13.754892274058463,"lng":100.50722122192383}],
-   "w1":"Route Ids <string>"}`
+
+
+| hour | string | used for routing at a specific time |
+| day | string | used for routing at a specific time |
+
+"confidenceInterval":"1",
+"normalizeByTime":"true",
+"compare":false,
+"routePoints"
+"w1"
