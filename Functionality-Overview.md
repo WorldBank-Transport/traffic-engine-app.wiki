@@ -189,3 +189,15 @@ Response:
 | pathEdges | Array of JSON Path Edges | Each edge includes: geometry hash, color, length, speed, stdDev, inferred. |
 | weeklyStats | 168 length Array.  1 entry for each hour in the week | Each entry includes: index, speed, stdDeviation. | 
 
+## Get List of Weeks
+
+POST: http://BASE_URL/weeks
+
+Payload: none
+
+Response:
+
+| Name | Type | Description |
+| --- | --- | --- |
+| weekStartTime | int | Unix time of start of week. |
+| weekId | int | week id | 
