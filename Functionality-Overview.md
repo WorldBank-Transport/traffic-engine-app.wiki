@@ -201,3 +201,18 @@ Response:
 | --- | --- | --- |
 | weekStartTime | int | Unix time of start of week. |
 | weekId | int | week id | 
+
+## Get Network Tab Status
+
+GET: http://BASE_URL/weeklyStats
+
+| Name | Type | Description |
+| --- | --- | --- |
+| confidenceInterval | string | sets t-test confidence interval |
+| normalizeByTime | boolean | Normalize by time if true.  Vehicle cont if false |
+| x1 | float | minimum longitude bounding box |
+| x2 | float | maximum longitude bounding box |
+| y1 | float | minimum latitude bounding box |
+| y2 | float | maximum latitude bounding box |
+| w1 | string | Comma separated string array of week ids |
+| w2 | string | Comma separated string array of week ids.  w2 is only used for comparison calls |
