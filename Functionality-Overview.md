@@ -168,11 +168,11 @@ The logos for Grab, World Bank Group, and Korea Green Growth Partnership are sto
 
 ## Get Route Statistics
 
-POST: http://<base url>/route
+POST: http://BASE_URL/route
 
 Payload:
-
-
+| Name | Type | Description |
+| --- | --- | --- |
 | hour | string | used for routing at a specific time |
 | day | string | used for routing at a specific time |
 
