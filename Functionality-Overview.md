@@ -176,9 +176,8 @@ Payload:
 | --- | --- | --- |
 | hour | string | used for routing at a specific time |
 | day | string | used for routing at a specific time |
-
-"confidenceInterval":"1",
-"normalizeByTime":"true",
-"compare":false,
-"routePoints"
-"w1"
+| confidenceInterval | string | sets t-test confidence interval |
+| normalizeByTime | boolean | Normalize by time if true.  Vehicle cont if false |
+| compare | boolean | Is this a comparison request? |
+| routePoints | array | Array of route points in the format [{lat1, lng1},{lat2, lng2}, ... , {latN, LngN}] |
+| w1 | string | String array of week ids |
