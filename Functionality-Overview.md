@@ -181,3 +181,11 @@ Payload:
 | compare | boolean | Is this a comparison request? |
 | routePoints | array | Array of route points in the format [{lat1, lng1},{lat2, lng2}, ... , {latN, LngN}] |
 | w1 | string | String array of week ids |
+
+Response:
+
+| Name | Type | Description |
+| --- | --- | --- |
+| pathEdges | Array of JSON Path Edges | Each edge includes: geometry hash, color, length, speed, stdDev, inferred. |
+| weeklyStats | 168 length Array.  1 entry for each hour in the week | Each entry includes: index, speed, stdDeviation. | 
+
