@@ -3,7 +3,7 @@ What is the Open Traffic App?
 
 The Open Traffic App is the interface that allows users to query data, plan routes, and view traffic data that has been collected as part of the Open Traffic project.
 
-**Setup requires configuring 4 main components.**
+**Setup requires configuring 5 main components.**
 
 1. Open Traffic App (The query tool)
 
@@ -12,6 +12,8 @@ The Open Traffic App is the interface that allows users to query data, plan rout
 3. OpenStreetMap (The map data)
 
 4. Open Trip Planner (The routing engine)
+
+5. Open Traffic CSV loader (The tool that loads data into the Traffic Engine)
 
 ## Configuring the Open Traffic App
 ### 1. Open Traffic App
@@ -45,6 +47,14 @@ The Open Traffic App is the interface that allows users to query data, plan rout
 
 3. install using `mvn install`
 
+### 5. CSV Loader
+
+1. Checkout the CSV loader from repo: https://github.com/WorldBank-Transport/csv-loader (last tested with commit: 0df02db7e16282c0c4e0e995da66ecbb9cbcb1be)
+
+2. Build using `mvn package`
+
+3. Install using `mvn install`
+
 ## Loading the Data into the Traffic Engine
 
 ### 1. Load the OpenStreetMap PBF (vector tiles) into the OSM server.
@@ -67,8 +77,10 @@ From the traffic-engine-app directory, execute the following
 
 ### 3. Load the GPS Data
 
-Execute the following to load the GPS data via CSV
+Execute the following to load the GPS data via CSV:
 
-`java -jar target/csv-loader.jar -f <PATH TO YOUR DATA as CSV> -u http://localhost:4567/locationUpdate`
+`java -jar /var/lib/opentraffic/csv-loader/target/csv-loader.jar -f <PATH TO YOUR DATA as CSV> -u http://localhost/locationUpdate`
 
-TODO: How load data from other format?
+The file can either be uncompressed or compressed with gzip, if the filename ends with ".gz". The CSV should have columns for time, vehicle ID, latitude, and longitude, in that order. For example, here is an example row:
+
+`2016-01-15T16:00:00.000Z,100641,14.620206,121.098061`
