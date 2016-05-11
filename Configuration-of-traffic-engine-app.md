@@ -3,7 +3,7 @@ What is the Open Traffic App?
 
 The Open Traffic App is the interface that allows users to query data, plan routes, and view traffic data that has been collected as part of the Open Traffic project.
 
-**Setup requires configuring 5 main components.**
+**Setup requires configuring 6 main components.**
 
 1. Open Traffic App (The query tool)
 
@@ -14,6 +14,8 @@ The Open Traffic App is the interface that allows users to query data, plan rout
 4. Open Trip Planner (The routing engine)
 
 5. Open Traffic CSV loader (The tool that loads data into the Traffic Engine)
+
+6. PostgreSQL database (to hold user account info and saved routes)
 
 ## Configuring the Open Traffic App
 ### 1. Open Traffic App
@@ -84,3 +86,17 @@ Execute the following to load the GPS data via CSV:
 The file can either be uncompressed or compressed with gzip, if the filename ends with ".gz". The CSV should have columns for time, vehicle ID, latitude, and longitude, in that order. For example, here is an example row:
 
 `2016-01-15T16:00:00.000Z,100641,14.620206,121.098061`
+
+### 4. Install PostgreSQL 9.3
+
+Modify postgresql.conf, set listen_addresses to '*' like so:
+listen_addresses = '*'		# what IP address(es) to listen on;
+
+Modify pg_hba.conf to match the lines below:
+# "local" is for Unix domain socket connections only
+local   all             all                                     peer
+# IPv4 local connections:
+host    all             all             127.0.0.1/32            md5
+# IPv6 local connections:
+host    all             all             ::1/128                 md5
+
