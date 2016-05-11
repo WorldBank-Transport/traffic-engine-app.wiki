@@ -93,13 +93,13 @@ apt-get install postgresql-9.3
 
 Modify postgresql.conf, set listen_addresses to '*' like so:
 
-`listen_addresses = '*'		\# what IP address(es) to listen on;
+`listen_addresses = '*'		`# what IP address(es) to listen on;
 
 Modify pg_hba.conf to match the lines below:
 
-`\# "local" is for Unix domain socket connections only
+`# "local" is for Unix domain socket connections only
 `local   all             all                                     peer
-`\# IPv4 local connections:
+`# IPv4 local connections:
 `host    all             all             127.0.0.1/32            md5
-`\# IPv6 local connections:
+`# IPv6 local connections:
 `host    all             all             ::1/128                 md5
