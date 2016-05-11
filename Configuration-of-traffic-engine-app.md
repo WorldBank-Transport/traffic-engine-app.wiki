@@ -92,9 +92,11 @@ The file can either be uncompressed or compressed with gzip, if the filename end
 apt-get install postgresql-9.3
 
 Modify postgresql.conf, set listen_addresses to '*' like so:
-`listen_addresses = '*'		# what IP address(es) to listen on;
+
+`listen_addresses = '*'		`# what IP address(es) to listen on;
 
 Modify pg_hba.conf to match the lines below:
+
 `# "local" is for Unix domain socket connections only
 local   all             all                                     peer
 `# IPv4 local connections:
