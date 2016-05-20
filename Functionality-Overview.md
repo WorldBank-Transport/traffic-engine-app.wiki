@@ -191,7 +191,7 @@ Response:
 
 ## Get List of Weeks
 
-POST: http://BASE_URL/weeks
+GET: http://BASE_URL/weeks
 
 Payload: none
 
