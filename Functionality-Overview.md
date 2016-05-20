@@ -170,7 +170,7 @@ The logos for Grab, World Bank Group, and Korea Green Growth Partnership are sto
 
 POST: http://BASE_URL/route
 
-Payload:
+Payload (JSON):
 
 | Name | Type | Description |
 | --- | --- | --- |
@@ -179,7 +179,7 @@ Payload:
 | confidenceInterval | string | sets t-test confidence interval |
 | normalizeByTime | boolean | Normalize by time if true.  Vehicle cont if false |
 | compare | boolean | Is this a comparison request? |
-| routePoints | array | Array of route points in the format [{lat1, lng1},{lat2, lng2}, ... , {latN, LngN}] |
+| routePoints | array | Array of route points in the format [{"lat":<lat coordinate1>, "lng":<lng coordinate1>},{"lat":<lat coordinate2>, "lng":<lng coordinate2>}, ... , "lat":<lat coordinateN>, "lng":<lng coordinateN>] |
 | w1 | string | Comma separated string array of week ids |
 | w2 | string | Comma separated string array of week ids.  w2 is only used for comparison calls |
 Response:
