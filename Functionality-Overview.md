@@ -192,7 +192,6 @@ Example Request Payload:
       "hour": "17",
       "utcAdjustment": 7,
       "day": "3",
-      "confidenceInterval": "1",
       "normalizeByTime": "true",
       "compare": false,
       "routePoints": [
