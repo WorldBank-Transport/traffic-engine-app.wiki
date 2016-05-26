@@ -181,7 +181,7 @@ Payload (JSON):
 | normalizeByTime | boolean | Normalize by time if true.  Vehicle count if false |
 | compare | boolean | Is this a comparison request? |
 | routePoints | array | Array of route points in the format [{"lat":LAT_1, "lng":LNG_1},{"lat":LAT_2, "lng":LNG_2}, ... , {"lat":LAT_N, "lng":LNG_N}] |
-| w1 | string | Comma separated string array of week ids |
+| w1 | string | Comma separated string array of week ids Week ids can be found using the get list of weeks call described below.  For example, [http://indonesia.opentraffic.camsys-apps.com/weeks](http://indonesia.opentraffic.camsys-apps.com/weeks) |
 | w2 | string | Comma separated string array of week ids.  w2 is only used for comparison calls |
 
 *Note about utcAdjustment: if your utcAdjustment is anything other than zero, your day/hour needs to be adjusted accordingly.  For instance, if you are wanting to view a trip at 10PM on Wednesday in a timezone that is 7 hours head of GMT, you should request a time of 5AM on Thursday (hour=5, day=4) with a utcAdjustment of 7. In the example below, the route was selected based on the fastest route at 10AM on Wednesday.
