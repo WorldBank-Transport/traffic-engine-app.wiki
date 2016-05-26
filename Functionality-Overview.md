@@ -183,7 +183,7 @@ Payload (JSON):
 | w1 | string | Comma separated string array of week ids |
 | w2 | string | Comma separated string array of week ids.  w2 is only used for comparison calls |
 
-Example:
+Example Request Payload:
 
     {
       "hour": "17",
@@ -242,7 +242,7 @@ GET: http://BASE_URL/weeklyStats
 
 example:
 
-http://BASE_URL/weeklyStats?x1=106.805844&x2=106.8139986&y1=-6.1437399&y2=-6.1420598&confidenceInterval=95&normalizeByTime=false
+    http://BASE_URL/weeklyStats?    x1=106.805844&x2=106.8139986&y1=-6.1437399&y2=-6.1420598&confidenceInterval=95&normalizeByTime=false
 
 Response:
 
