@@ -220,6 +220,10 @@ GET: http://BASE_URL/weeks
 
 Payload: none
 
+Example: [http://indonesia.opentraffic.camsys-apps.com/weeks](http://indonesia.opentraffic.camsys-apps.com/weeks)
+
+*You may need to be logged in for this request to work.
+
 Response:
 
 | Name | Type | Description |
