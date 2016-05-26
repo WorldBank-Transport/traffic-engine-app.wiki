@@ -174,14 +174,17 @@ Payload (JSON):
 
 | Name | Type | Description |
 | --- | --- | --- |
-| hour | string | used for routing at a specific time |
-| day | string | used for routing at a specific time |
+| hour | string | used for routing at a specific time. Valid values are 0 to 23|
+| day | string | used for routing at a specific time.  Valid values are 0-6 where 0 is Sunday and 6 is Saturday |
+| utcAdjustment | integer | used to offset timezones from GMT.  E.g, if your timezone is 7 hours ahead of GMT, this value should be set to 7.  Valid values are -12 to 12. |
 | confidenceInterval | string | sets t-test confidence interval |
 | normalizeByTime | boolean | Normalize by time if true.  Vehicle cont if false |
 | compare | boolean | Is this a comparison request? |
 | routePoints | array | Array of route points in the format [{"lat":LAT_1, "lng":LNG_1},{"lat":LAT_2, "lng":LNG_2}, ... , {"lat":LAT_N, "lng":LNG_N}] |
 | w1 | string | Comma separated string array of week ids |
 | w2 | string | Comma separated string array of week ids.  w2 is only used for comparison calls |
+
+*Note about utcAdjustment: if your utcAdjustment is anything other than zero, your day/hour needs to be adjusted accordingly.  For instance, if you are wanting to view a trip at 10PM on Wednesday in a timezone that is 7 hours head of GMT, you should request a time of 5AM on Thursday (hour=5, day=4) with a utcAdjustment of 7. In the example below, the route was selected based on the fastest route at 10AM on Wednesday.
 
 Example Request Payload:
 
