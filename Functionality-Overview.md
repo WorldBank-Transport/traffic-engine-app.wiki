@@ -182,6 +182,29 @@ Payload (JSON):
 | routePoints | array | Array of route points in the format [{"lat":LAT_1, "lng":LNG_1},{"lat":LAT_2, "lng":LNG_2}, ... , {"lat":LAT_N, "lng":LNG_N}] |
 | w1 | string | Comma separated string array of week ids |
 | w2 | string | Comma separated string array of week ids.  w2 is only used for comparison calls |
+
+Example:
+
+    {
+      "hour": "17",
+      "utcAdjustment": 7,
+      "day": "3",
+      "confidenceInterval": "1",
+      "normalizeByTime": "true",
+      "compare": false,
+      "routePoints": [
+        {
+          "lat": -6.2774195885844435,
+          "lng": 106.96117401123045
+        },
+        {
+          "lat": -6.3277536243514545,
+          "lng": 106.89456939697266
+        }
+      ],
+      "w1": "2347,2348,2349,2350,2351,2352,2353,2354,2355,2356,2357,2358,2360,2361,2362,2363,2364,2365,2366,2367,2368,2369,2370,2371,2372,2373,2374,2375,2376,2377,2378,2399,2400,2401,2402,2403,2404,2405,2406,2407,2408"
+    }
+
 Response:
 
 | Name | Type | Description |
@@ -226,4 +249,3 @@ Response:
 | Name | Type | Description |
 | --- | --- | --- |
 | weeklyStats | 168 length Array.  1 entry for each hour in the week | Each entry includes: index, speed, stdDeviation. | 
-
