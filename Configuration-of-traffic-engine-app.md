@@ -76,6 +76,8 @@ d. run cmd below ( this assumes you have a dir called /testdata and the pbf file
 From the traffic-engine-app directory, execute the following 
 
 `mvn exec:java -Dexec.mainClass="com.conveyal.osmlib.VanillaExtract" -Dexec.args="../testdata/test.db"`
+`java -jar target/traffic-engine-app.jar`
+
 
 ### 3. Load the GPS Data
 
