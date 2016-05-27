@@ -214,7 +214,7 @@ Response:
 | pathEdges | Array of JSON Path Edges | Each edge includes: geometry hash, color, length, speed, stdDev, inferred. |
 | weeklyStats | 168 length Array.  1 entry for each hour in the week | Each entry includes: index, speed, stdDeviation. | 
 
-The pathEdge is an array of edges along the path.  Each edge in the array contains the following:
+The **pathEdge** is an array of edges along the path.  Each edge in the array contains the following:
 
 | Name | Description |
 | --- | --- |
@@ -229,12 +229,10 @@ The pathEdge is an array of edges along the path.  Each edge in the array contai
 | speedmap | speedMap is defined below |
 | countmap | countMap is defined below |
 
-speedMap is a  json object containing the following elements.
+**speedMap** is a  json object containing the one element for each hour in the week, where hour 0 is the first hour of the week and 167 is the last hour of the week. (*)
 
-| name | description |
-| --- | --- |
 
-countMap is a json object that contains one element for each hour in the week, where hour 0 is the first hour of the week and 167 is the last hour of the week.  For each hour in the week, the total vehicle count is shown for this segment.  The some of all hours in this object equals the count value shown in the pathEdge object.
+**countMap** is a json object that contains one element for each hour in the week, where hour 0 is the first hour of the week and 167 is the last hour of the week.  For each hour in the week, the total vehicle count is shown for this segment.  The some of all hours in this object equals the count value shown in the pathEdge object.
 
 
 
