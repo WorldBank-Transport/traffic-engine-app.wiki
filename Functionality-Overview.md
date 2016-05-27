@@ -174,8 +174,8 @@ Payload (JSON):
 
 | Name | Type | Description |
 | --- | --- | --- |
-| hour | string | used for routing at a specific time. Valid values are 0 to 23|
-| day | string | used for routing at a specific time.  Valid values are 0-6 where 0 is Sunday and 6 is Saturday |
+| hour | string | used for routing at a specific time. Valid values are 0 to 23 (Used for finding the fastest route at a specific time. If this is specified, day must also be specified.) |
+| day | string | used for routing at a specific time.  Valid values are 1-7 where 1 is Monday and 7 is Sunday (Used for finding the fastest route at a specific time. If this is specified, hour must also be specified.) |
 | utcAdjustment | integer | used to offset timezones from GMT.  E.g, if your timezone is 7 hours ahead of GMT, this value should be set to 7.  Valid values are -12 to 12. |
 | confidenceInterval | string | sets t-test confidence interval.  The confidence interval can be set to 90%, 95%, 97% or 99%.  These values are mapped to 0, 1, 2, and 3 respectively.  For example if you want a confidence interval of 95%, set this value to 0, if you want a confidence interval of 95%, set this value to 1.|
 | normalizeByTime | boolean | Normalize by time if true.  Vehicle count if false |
