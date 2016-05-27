@@ -211,8 +211,11 @@ Response:
 
 | Name | Type | Description |
 | --- | --- | --- |
+| averageSpeedForRouteInKph | Average measured speed along this path. |
+| travelTimeInSeconds | Average time to travel this path. |
 | pathEdges | Array of JSON Path Edges | Each edge includes: geometry hash, color, length, speed, stdDev, inferred. |
 | weeklyStats | 168 length Array.  1 entry for each hour in the week | Each entry includes: index, speed, stdDeviation. | 
+| inferred | If true, portions of this path used estimated speed data instead of measured data.  This is done when insufficient data has been collected along a segment. |
 
 The **pathEdge** is an array of edges along the path.  Each edge in the array contains the following:
 
