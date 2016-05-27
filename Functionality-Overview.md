@@ -214,6 +214,20 @@ Response:
 | pathEdges | Array of JSON Path Edges | Each edge includes: geometry hash, color, length, speed, stdDev, inferred. |
 | weeklyStats | 168 length Array.  1 entry for each hour in the week | Each entry includes: index, speed, stdDeviation. | 
 
+The pathEdge is an array of edges along the path.  Each edge in the array contains the following:
+
+| Name | Description |
+| segmentId | Id tying this segment back to OpenStreetMap |
+| geometry | polyline of the segment | 
+| color | Color code used to color the segment |
+| length | Length of the segment in meters (*) |
+| speed | Speed along this segment in meters per second (*) |
+| stdDev | Standard deviation of the measured speed |
+| inferred | If inferred = true, this segment does not have sufficient data to estimate speed.  Speed is inferred from nearby segments of similar road type. |
+| count | The number of vehicles counted along this segment during the time period specified in the request |
+| speedmap | peedMap is defined below |
+| countmap | countMap is defined below |
+
 ## Get List of Weeks
 
 GET: http://BASE_URL/weeks
