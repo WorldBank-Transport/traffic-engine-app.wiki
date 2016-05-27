@@ -221,8 +221,8 @@ The **pathEdge** is an array of edges along the path.  Each edge in the array co
 | segmentId | Id tying this segment back to OpenStreetMap |
 | geometry | Polyline of the segment | 
 | color | Color code used to color the segment |
-| length | Length of the segment in meters (*) |
-| speed | Average speed along this segment in meters per second (*) |
+| length | Length of the segment in meters |
+| speed | Average speed along this segment in meters per second |
 | stdDev | Standard deviation of the measured speed |
 | inferred | If inferred = true, this segment does not have sufficient data to estimate speed.  Speed is inferred from nearby segments of similar road type. |
 | count | The number of vehicles counted along this segment during the time period specified in the request |
