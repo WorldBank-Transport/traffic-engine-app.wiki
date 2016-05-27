@@ -219,15 +219,25 @@ The pathEdge is an array of edges along the path.  Each edge in the array contai
 | Name | Description |
 | --- | --- |
 | segmentId | Id tying this segment back to OpenStreetMap |
-| geometry | polyline of the segment | 
+| geometry | Polyline of the segment | 
 | color | Color code used to color the segment |
 | length | Length of the segment in meters (*) |
-| speed | Speed along this segment in meters per second (*) |
+| speed | Average speed along this segment in meters per second (*) |
 | stdDev | Standard deviation of the measured speed |
 | inferred | If inferred = true, this segment does not have sufficient data to estimate speed.  Speed is inferred from nearby segments of similar road type. |
 | count | The number of vehicles counted along this segment during the time period specified in the request |
 | speedmap | speedMap is defined below |
 | countmap | countMap is defined below |
+
+speedMap is a  json object containing the following elements.
+
+| name | description |
+| --- | --- |
+
+countMap is a json object that contains one element for each hour in the week, where hour 0 is the first hour of the week and 167 is the last hour of the week.  For each hour in the week, the total vehicle count is shown for this segment.  The some of all hours in this object equals the count value shown in the pathEdge object.
+
+
+
 
 ## Get List of Weeks
 
