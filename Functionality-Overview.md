@@ -226,13 +226,8 @@ The **pathEdge** is an array of edges along the path.  Each edge in the array co
 | stdDev | Standard deviation of the measured speed |
 | inferred | If inferred = true, this segment does not have sufficient data to estimate speed.  Speed is inferred from nearby segments of similar road type. |
 | count | The number of vehicles counted along this segment during the time period specified in the request |
-| speedmap | speedMap is defined below |
-| countmap | countMap is defined below |
-
-**speedMap** is a  json object containing the one element for each hour in the week, where hour 0 is the first hour of the week and 167 is the last hour of the week. (*)
-
-
-**countMap** is a json object that contains one element for each hour in the week, where hour 0 is the first hour of the week and 167 is the last hour of the week.  For each hour in the week, the total vehicle count is shown for this segment.  The some of all hours in this object equals the count value shown in the pathEdge object.
+| speedmap | A json object containing the one element for each hour in the week, where hour 0 is the first hour of the week and 167 is the last hour of the week. (*) |
+| countmap | A json object that contains one element for each hour in the week, where hour 0 is the first hour of the week and 167 is the last hour of the week.  For each hour in the week, the total vehicle count is shown for this segment.  The some of all hours in this object equals the count value shown in the pathEdge object. |
 
 
 
