@@ -229,8 +229,8 @@ The **pathEdge** is an array of edges along the path.  Each edge in the array co
 | stdDev | Standard deviation of the measured speed |
 | inferred | If inferred = true, this segment does not have sufficient data to estimate speed.  Speed is inferred from nearby segments of similar road type. |
 | count | The number of vehicles counted along this segment during the time period specified in the request |
-| speedmap | A json object containing the one element for each hour in the week, where hour 0 is the first hour of the week and 167 is the last hour of the week. (*) |
-| countmap | A json object that contains one element for each hour in the week, where hour 0 is the first hour of the week and 167 is the last hour of the week.  For each hour in the week, the total vehicle count is shown for this segment.  The some of all hours in this object equals the count value shown in the pathEdge object. |
+| speedmap | An associative array keyed by each hour in the week, where hour 0 is the first hour of the week and 167 is the last hour of the week. and the value is a sum of the speeds observed in KPH.  To compute the average speed, you fetch the count from the countmap and divide the sum by the count. |
+| countmap | An associative array keyed by each hour in the week, where hour 0 is the first hour of the week and 167 is the last hour of the week.  For each hour in the week, the total vehicle count is shown for this segment.  The sum of all hours in this object equals the count value shown in the pathEdge object. |
 
 
 **weeklyStats** is an array of length 168. There is one object for each hour of the week containing detailed information about statistics along the path for that given hour.  weeklyStats contains the following information
@@ -238,11 +238,11 @@ The **pathEdge** is an array of edges along the path.  Each edge in the array co
 | Name | Description |
 | --- | --- |
 | h | The hour of the week.  Valid values are 1-168 |
-| s | (*) |
+| s | Sum of the speeds observed in KPH, divide by c to obtain the average. |
 | c | Total measurement count during this hour along the entire path. |
 | avg | Average speed at this hour in meters per second along the entire path. |
 | std | Standard deviation at this hour along the entire path. |
-| t | (*) |
+| t | Unused. |
 | hourOfDay | Hour of day.  Valid values are 1-24. |
 | dayOfWeek | Day of week. Valid values are 1-7. |
 
