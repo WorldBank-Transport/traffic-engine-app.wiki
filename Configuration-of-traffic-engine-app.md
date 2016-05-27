@@ -73,9 +73,12 @@ d. run cmd below ( this assumes you have a dir called /testdata and the pbf file
 
 ### 2. Start the traffic-engine.app
 
-From the traffic-engine-app directory, execute the following 
+From the traffic-engine-app directory, execute the following to start the Vex server
 
 `mvn exec:java -Dexec.mainClass="com.conveyal.osmlib.VanillaExtract" -Dexec.args="../testdata/test.db"`
+
+and the following to start the main application:
+
 `java -jar target/traffic-engine-app.jar`
 
 
