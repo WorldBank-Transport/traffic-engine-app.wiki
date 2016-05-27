@@ -217,6 +217,7 @@ Response:
 The pathEdge is an array of edges along the path.  Each edge in the array contains the following:
 
 | Name | Description |
+| --- | --- |
 | segmentId | Id tying this segment back to OpenStreetMap |
 | geometry | polyline of the segment | 
 | color | Color code used to color the segment |
@@ -225,7 +226,7 @@ The pathEdge is an array of edges along the path.  Each edge in the array contai
 | stdDev | Standard deviation of the measured speed |
 | inferred | If inferred = true, this segment does not have sufficient data to estimate speed.  Speed is inferred from nearby segments of similar road type. |
 | count | The number of vehicles counted along this segment during the time period specified in the request |
-| speedmap | peedMap is defined below |
+| speedmap | speedMap is defined below |
 | countmap | countMap is defined below |
 
 ## Get List of Weeks
