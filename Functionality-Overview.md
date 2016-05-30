@@ -284,6 +284,15 @@ example:
 
 Response:
 
-| Name | Type | Description |
-| --- | --- | --- |
-| weeklyStats | 168 length Array.  1 entry for each hour in the week | Each entry includes: index, speed, stdDeviation. | 
+168 length Array.  1 entry for each hour in the week.  Each entry includes the following.
+
+| Name | Description |
+| --- | --- |
+| h | The hour of the week.  Valid values are 1-168 |
+| s | Sum of the speeds observed in KPH, divide by c to obtain the average. |
+| c | Total measurement count during this hour along the entire path. |
+| avg | Average speed at this hour in meters per second along the entire path. |
+| std | Standard deviation at this hour along the entire path. |
+| t | Unused. |
+| hourOfDay | Hour of day.  Valid values are 1-24. |
+| dayOfWeek | Day of week. Valid values are 1-7. |
